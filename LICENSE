@@ -1,0 +1,42 @@
+The Digital Amanuensis
+Copyright 2026 Oleksandra Ponomarenko, ARIG Lab
+
+Different terms apply to different parts of this repository. Each grant
+applies only to rights held by the licensor. Third-party material retains
+its own terms.
+
+Documentation and visual works
+
+The original prose, diagrams, PDF and dashboard visual design
+are licensed under Creative Commons
+Attribution-NonCommercial 4.0 International (CC BY-NC 4.0).
+This includes the original presentation of the results. It does not
+restrict the use of facts or other material outside copyright protection.
+
+Full terms: LICENSES/CC-BY-NC-4.0.txt
+https://creativecommons.org/licenses/by-nc/4.0/
+
+When sharing or adapting these works, credit Oleksandra Ponomarenko,
+ARIG Lab, The Digital Amanuensis, link to the source and licence, and indicate
+any changes. Retain applicable notices.
+Source: https://github.com/oleksandraponomarenko/the-digital-amanuensis
+
+Software
+
+The HTML, CSS and JavaScript implementation in dashboard/index.html
+is licensed under the PolyForm Noncommercial License 1.0.0.
+The visual works described above retain their CC BY-NC 4.0 terms.
+
+Required Notice: Copyright 2026 Oleksandra Ponomarenko, ARIG Lab
+
+Full terms: LICENSES/PolyForm-Noncommercial-1.0.0.txt
+https://polyformproject.org/licenses/noncommercial/1.0.0
+
+Other permissions
+
+For commercial use outside these grants or other
+permissions, contact the owner through the repository. Do not post any
+private material in public issues.
+
+The voluntary request about AI training in the README does not alter
+either licence. The licence texts themselves retain their original terms.
