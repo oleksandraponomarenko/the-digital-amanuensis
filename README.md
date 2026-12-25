@@ -1,11 +1,15 @@
 # The Digital Amanuensis
 ### Human–AI collaboration in practice
 
+![Manuscript activity across 15 threads and 44 active days. July peaked at 2,347 messages, followed by August with 914.](assets/rhythm-v1.png)
+
+![Separate Codex profile across all projects. Rounded figures include 1B lifetime tokens, 78.3M peak tokens with an unspecified interval, a longest task of 2h 5m and a 14-day streak.](assets/profile-card-v1.png)
+
+[Read the one-page case study](assets/brief-v1.pdf) · [Explore the dashboard](#explore-the-dashboard) · [Review the evidence](#what-the-checks-established)
+
 An earlier passage had slipped back into a compiled chapter. I spotted it, identified the replacement and asked for a check before approving delivery. The assistant reported the correction. Whether the stored copy contained it remains an open question.
 
 That last distinction matters. **Approving a revision and verifying the saved file are two different jobs.**
-
-[Read the one-page case study](assets/brief-v1.pdf) · [Explore the dashboard](#explore-the-dashboard) · [Review the evidence](#what-the-checks-established)
 
 ## An old profession, a new technology
 
