@@ -1,78 +1,87 @@
 # The Digital Amanuensis
-### Human–AI collaboration in practice
 
-![Manuscript activity across 15 threads and 44 active days. July peaked at 2,347 messages, followed by August with 914.](assets/rhythm-v1.png)
+### Working with an AI assistant on a novel
 
-![Separate Codex profile across all projects. Rounded figures include 1B lifetime tokens, 78.3M peak tokens with an unspecified interval, a longest task of 2h 5m and a 14-day streak.](assets/profile-card-v1.png)
+An old passage slipped back into a chapter I had already revised. I recognised it, specified the replacement and asked for a check. The assistant reported the correction. **How could I tell which version a reader would open?**
 
-[Read the one-page case study](assets/brief-v1.pdf) · [Explore the dashboard](#explore-the-dashboard) · [Review the evidence](#what-the-checks-established)
+My name is Oleksandra Ponomarenko. I’m writing a novel with several interwoven plot lines. I used **Work mode** to direct an AI assistant in ordinary conversation, without writing code. I set the research questions, chose what belonged in the story and approved each change I wanted to keep.
 
-An earlier passage had slipped back into a compiled chapter. I spotted it, identified the replacement and asked for a check before approving delivery. The assistant reported the correction. Whether the stored copy contained it remains an open question.
+[One-page brief](assets/brief-v2.pdf) · [Interactive dashboard](dashboard/index.html) · [Four editorial cases](docs/cases-v2.md) · [Try the workflow](docs/workflow-v2.md) · [Evidence](docs/evidence-v2.md)
 
-That last distinction matters. **Approving a revision and verifying the saved file are two different jobs.**
+![15 threads over 44 active days. Of 3,495 messages, 1,418 were mine and 2,077 came from the assistant. July peaked at 2,347 messages.](assets/rhythm-v1.png)
 
-## An old profession, a new technology
+July and August each had 19 active days. July contained **3.13 times** as many text tokens. The figures count conversation, including repeated drafts. They tell us how much text passed through the chat. They cannot tell us who wrote the book.
 
-An amanuensis helped a writer take down or copy text. A language model can also propose edits, which raises a practical question. Who decides which words survive?
+## Where did I first describe her grey eyes?
 
-I worked on one manuscript through ordinary chat, using a word processor for drafts and cloud storage for delivery. I set the scope, tested suggestions against the manuscript and decided what to keep. The assistant proposed alternatives, revised passages and helped assemble sections. No programming was required to direct the editorial work.
+I needed to find the chapter where I first described the heroine’s grey eyes. A plausible answer from memory would have been little use. I wanted the passage so I could read it in context.
+
+That is one job for a digital *amanuensis*, a secretary who helps a writer work with text. Here are four places where I drew the line between assistance and editorial judgement.
+
+| Question | What I asked the assistant to do | What I decided |
+|---|---|---|
+| [Continuity](docs/cases-v2.md#continuity) | Locate a character detail across chapters. | Which description belongs to the story. |
+| [Research](docs/cases-v2.md#research) | Revisit an address after a proposed walk doubled back. | How to stage the scene. |
+| [Editing](docs/cases-v2.md#editing) | Rework an excerpt and restore lost detail. | How much of the chapter to open for revision and which rhythm to keep. |
+| [Version control](docs/cases-v2.md#version-control) | Replace the older passage and check the assembled text. | Which wording to approve for delivery. |
+
+## From dictation to revision
+
+The work once passed through several pairs of hands. [Eusebius, *Church History* VI.23](https://www.newadvent.org/fathers/250106.htm) describes Origen dictating to more than seven amanuenses who took turns. Copyists also worked on the text.
+
+A different task survives on the pages of [Codex Sinaiticus](https://www.codexsinaiticus.org/en/project/transcription_detailed.aspx). In this manuscript, which includes the Gospels, scholars distinguish the hands that copied text from those that corrected it. Sometimes the same scribe did both jobs.
+
+A language model can supply a fresh sentence while looking for an old one. So I separate two requests in my editorial practice. **Show me what the draft says. Then, separately, suggest a change.**
 
 ## The editorial pull request
 
-This analogy describes how I wanted a revision to move through review. The records establish individual decisions, with gaps in the delivery trail.
+I borrow a distinction from software review. A proposal can be accepted while the wrong version still sits in the delivery folder. This diagram shows the procedure I recommend, including the final check that the case records leave open.
 
 ```mermaid
 flowchart TD
     A[Author defines the task] --> B[Assistant proposes a revision]
-    B --> C[Author reviews the change]
+    B --> C[Author reviews it in context]
     C --> D{Approved?}
     D -->|No| E[Author requests changes]
     E --> B
-    D -->|Yes| F[Integrate the approved text]
-    F --> G[Check the assembled document]
-    G --> H[Deliver the approved version]
-    H --> I[Verify the stored copy]
+    D -->|Yes| F[Integrate approved wording]
+    F --> G{Assembly matches approval?}
+    G -->|No| H[Locate discrepancy and correct assembly]
+    H --> F
+    G -->|Yes| I[Deliver the approved version]
+    I --> J{Stored copy matches?}
+    J -->|Yes| K[Verified delivery]
+    J -->|No| L[Report mismatch to author]
+    L --> C
+    J -->|No access| M[Record delivery as unverified]
+    M -->|Access restored| J
+    classDef decision fill:#f4c36d,stroke:#935b14,color:#103b42
+    classDef verified fill:#177973,stroke:#103b42,color:#ffffff
+    class D,G,J decision
+    class K verified
 ```
 
-| Software engineering | Editorial collaboration |
+| Software review | Editorial practice |
 |---|---|
-| Issue | Editorial task |
-| Working branch | Working draft |
-| Pull request | Proposed revision |
-| Code review | Author’s review |
-| Requested changes | Editorial corrections |
-| Approval | Author’s decision |
-| Merge | Integration into the manuscript |
-| Release | Delivery of the approved version |
+| Issue and working branch | A defined question and a working draft |
+| Pull request | Proposed wording alongside the source |
+| Review and requested changes | The author accepts, rejects or requests revision |
+| Merge | Insert the approved passage into the manuscript |
+| Release and verification | Deliver the file, reopen it and compare the stored text |
 
-## Three decisions in practice
+## What the review could establish
 
-| Situation | My decision | What followed |
-|---|---|---|
-| A proposed walk doubled back. | I asked for the address to be checked. | I used the revised route to plan a scene. The location still needs independent verification. |
-| A rewrite lost its pace. | I narrowed the review from a chapter to excerpts and asked for detail to be restored. | The next revision had a more precise brief. |
-| An older passage resurfaced. | I specified the replacement and approved delivery after a reported check. | The saved version still needs verification. |
+**41 of 47** · Two AI reviewers assessed 80 sampled messages. Both identified 47 as delegating a task. In 41 of those, both also found a choice, constraint or correction from me.
 
-## Explore the dashboard
+**3,180 of 3,180** · Joining 11 sections in order reproduced every nonempty body paragraph in an assembled draft. That comparison answered a question about assembly. To answer the opening question, I would also need to reopen the delivered copy and compare the passage there.
 
-Open the [standalone HTML](dashboard/index.html), choose **Download raw file** and open the saved file in a browser. It runs offline. Select **Text tokens** and compare July with August, then switch to **Messages** or inspect a day on the calendar.
+[See the evidence and its limits](docs/evidence-v2.md) · [Adapt the review to a thesis, technical manual or report](docs/workflow-v2.md)
 
-| Selected conversations | Active days | Messages | Visible text tokens |
-|---:|---:|---:|---:|
-| 15 | 44 | 3,495 | 2,032,483 |
+## Beyond the manuscript
 
-July and August each had **19 active days**. July contained 1,455,375 tokens against 465,334 in August, a 3.13-fold difference. The calendar alone hides that contrast.
+![All-project Codex profile, week of 6 December 2026. Rounded totals include 1B lifetime tokens, 78.3M peak tokens with unspecified interval, longest task 2h 5m and 14-day streak.](assets/profile-card-v1.png)
 
-**Beyond this manuscript** · My Codex profile displayed **1B lifetime tokens** across all projects through the week of 6 December 2026. This rounded figure comes from profile screenshots and has a different scope from the manuscript counts. The two totals cannot be added.
-
-## What the checks established
-
-- **Editorial direction.** Two AI reviewers assessed 80 sampled messages. Both classified 47 as delegating a task. In 41 of those 47, both also identified a specific choice, constraint or correction from me. This describes the sample only.
-- **Assembly.** Joining 11 section files in order reproduced 3,180 of 3,180 nonempty body paragraphs in an assembled draft. Each section appeared once. This text check did not test formatting or the delivered file.
-
-These results come from the 13 December 2026 retrospective review. The public dashboard contains daily aggregates. The source conversations, manuscript and reviewer records remain private.
-
-**Counting method** · 4 May–11 November 2026, UTC. The selection contains 1,418 writer and 2,077 assistant messages. May and November are partial months. October has no retained messages. Each visible message was counted once with o200k_base, including repeated passages each time they appeared. Text volume cannot measure authorship, working hours or billing.
+These profile figures cover all projects. They have a different scope and counting method from the manuscript sample.
 
 ## Reuse
 
