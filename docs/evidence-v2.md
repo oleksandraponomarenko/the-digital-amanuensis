@@ -4,6 +4,8 @@
 
 The 13 December 2026 retrospective covered one novel in progress. Its private sources include conversations and drafts. Public figures below describe selected activity. The original messages, manuscript and reviewer records remain private.
 
+The latest assembled Draft 6 contains 11 chapters and 3,688 nonempty body paragraphs. I counted 59,157 words and 381,178 characters including spaces in the body, including headings. Words are letter or number sequences with internal apostrophes and hyphens retained. Character counts exclude paragraph and line breaks. Later standalone additions to Chapter 1 are outside this count. The assembly check below concerns the earlier Draft 5.
+
 | Question | Evidence | Limit |
 |---|---|---|
 | Did the author direct the work? | In an 80-message sample, two AI reviewers agreed on 47 task delegations and identified author direction in 41 of those. | These are joint classifications within a sample. They cannot estimate literary authorship. |

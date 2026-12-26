@@ -6,7 +6,19 @@ An old passage slipped back into a chapter I had already revised. I recognised i
 
 My name is Oleksandra Ponomarenko. I’m writing a novel with several interwoven plot lines. I used **Work mode** to direct an AI assistant in ordinary conversation, without writing code. I set the research questions, chose what belonged in the story and approved each change I wanted to keep.
 
-[One-page brief](assets/brief-v2.pdf) · [Interactive dashboard](dashboard/index.html) · [Four editorial cases](docs/cases-v2.md) · [Try the workflow](docs/workflow-v2.md) · [Evidence](docs/evidence-v2.md)
+The latest assembled draft I counted runs to 11 chapters, **59,157 words** and **381,178 characters including spaces**.
+
+[One-page brief](assets/brief-v2.pdf) · [Dashboard HTML](dashboard/index.html) · [Four editorial cases](docs/cases-v2.md) · [Try the workflow](docs/workflow-v2.md) · [Evidence](docs/evidence-v2.md)
+
+## From dictation to revision
+
+In [Romans 16:22](https://www.biblegateway.com/passage/?search=Romans+16%3A22&version=NRSVUE), Tertius pauses to greet the readers in his own voice. Paul’s letter preserves the name of the person who wrote it down.
+
+[Marcus Tullius Tiro](https://academic.oup.com/edited-volume/61673/chapter-abstract/548204228), Cicero’s secretary and literary adviser, is associated with a system of shorthand known as Tironian notes. After Cicero’s death, Tiro published some of his speeches and letters. His work spanned the distance between capturing words and preparing them for readers.
+
+A language model can supply a fresh sentence while looking for an old one. So I separate two requests in my editorial practice. **Show me what the draft says. Then, separately, suggest a change.**
+
+For offline use, open **Dashboard HTML**, select **Download raw file** and open the saved file in a browser.
 
 ![15 threads over 44 active days. Of 3,495 messages, 1,418 were mine and 2,077 came from the assistant. July peaked at 2,347 messages.](assets/rhythm-v1.png)
 
@@ -24,14 +36,6 @@ That is one job for a digital *amanuensis*, a secretary who helps a writer work 
 | [Research](docs/cases-v2.md#research) | Revisit an address after a proposed walk doubled back. | How to stage the scene. |
 | [Editing](docs/cases-v2.md#editing) | Rework an excerpt and restore lost detail. | How much of the chapter to open for revision and which rhythm to keep. |
 | [Version control](docs/cases-v2.md#version-control) | Replace the older passage and check the assembled text. | Which wording to approve for delivery. |
-
-## From dictation to revision
-
-The work once passed through several pairs of hands. [Eusebius, *Church History* VI.23](https://www.newadvent.org/fathers/250106.htm) describes Origen dictating to more than seven amanuenses who took turns. Copyists also worked on the text.
-
-A different task survives on the pages of [Codex Sinaiticus](https://www.codexsinaiticus.org/en/project/transcription_detailed.aspx). In this manuscript, which includes the Gospels, scholars distinguish the hands that copied text from those that corrected it. Sometimes the same scribe did both jobs.
-
-A language model can supply a fresh sentence while looking for an old one. So I separate two requests in my editorial practice. **Show me what the draft says. Then, separately, suggest a change.**
 
 ## The editorial pull request
 
@@ -73,7 +77,7 @@ flowchart TD
 
 **41 of 47** · Two AI reviewers assessed 80 sampled messages. Both identified 47 as delegating a task. In 41 of those, both also found a choice, constraint or correction from me.
 
-**3,180 of 3,180** · Joining 11 sections in order reproduced every nonempty body paragraph in an assembled draft. That comparison answered a question about assembly. To answer the opening question, I would also need to reopen the delivered copy and compare the passage there.
+**3,180 of 3,180** · Joining 11 sections in order reproduced every nonempty body paragraph in Draft 5. That comparison answered a question about assembly. To answer the opening question, I would also need to reopen the delivered copy and compare the passage there.
 
 [See the evidence and its limits](docs/evidence-v2.md) · [Adapt the review to a thesis, technical manual or report](docs/workflow-v2.md)
 
