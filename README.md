@@ -8,7 +8,9 @@ My name is Oleksandra Ponomarenko. I’m writing a novel with several interwoven
 
 The latest assembled draft I counted runs to 11 chapters, **59,157 words** and **381,178 characters including spaces**.
 
-[One-page brief](assets/brief-v2.pdf) · [Dashboard HTML](dashboard/index.html) · [Four editorial cases](docs/cases-v2.md) · [Try the workflow](docs/workflow-v2.md) · [Evidence](docs/evidence-v2.md)
+**[Open the interactive dashboard](https://oleksandraponomarenko.github.io/the-digital-amanuensis/dashboard/)** · [One-page brief](assets/brief-v2.pdf) · [Four editorial cases](docs/cases-v2.md) · [Try the workflow](docs/workflow-v2.md) · [Evidence](docs/evidence-v2.md)
+
+For offline use, open the [standalone HTML file](dashboard/index.html), select **Download raw file** and open the saved file in your browser.
 
 ## From dictation to revision
 
@@ -17,8 +19,6 @@ In [Romans 16:22](https://www.biblegateway.com/passage/?search=Romans+16%3A22&ve
 [Marcus Tullius Tiro](https://academic.oup.com/edited-volume/61673/chapter-abstract/548204228), Cicero’s secretary and literary adviser, is associated with a system of shorthand known as Tironian notes. After Cicero’s death, Tiro published some of his speeches and letters. His work spanned the distance between capturing words and preparing them for readers.
 
 A language model can supply a fresh sentence while looking for an old one. So I separate two requests in my editorial practice. **Show me what the draft says. Then, separately, suggest a change.**
-
-For offline use, open **Dashboard HTML**, select **Download raw file** and open the saved file in a browser.
 
 ![15 threads over 44 active days. Of 3,495 messages, 1,418 were mine and 2,077 came from the assistant. July peaked at 2,347 messages.](assets/rhythm-v1.png)
 
